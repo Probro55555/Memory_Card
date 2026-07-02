@@ -1,0 +1,21 @@
+.small_cards {
+   
+    border: 1px solid white;
+    height: 100%;
+  max-height: 300px; /* Adjust this number to make the cards smaller or larger */
+  aspect-ratio: 3/4; /* Keeps it shaped like a standard trading card */
+  
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  
+}
+
+.small_cards > img {
+    
+  height:100%;
+  width: 100%;
+  object-fit: cover; /* Crops the image to fit the box without squishing it */
+  display: block; 
+
+}
